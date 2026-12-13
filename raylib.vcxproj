@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+ <ItemGroup Label="ProjectConfigurations">
+ <ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration>
+<ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+ </ItemGroup>
+ <PropertyGroup Label="Globals"><ProjectGuid>{89141C23-B77A-4F03-9440-DA5C6E0D6012}</ProjectGuid><Keyword>Win32Proj</Keyword><RootNamespace>raylib</RootNamespace><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
+ <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+ <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration"><ConfigurationType>StaticLibrary</ConfigurationType><UseDebugLibraries>true</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration"><ConfigurationType>StaticLibrary</ConfigurationType><UseDebugLibraries>false</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+ <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+ <PropertyGroup><OutDir>$(ProjectDir)build-vs\$(Configuration)\</OutDir><IntDir>$(ProjectDir)build-vs\obj\raylib\$(Configuration)\</IntDir><TargetName>raylib</TargetName></PropertyGroup>
+ <ItemDefinitionGroup>
+  <ClCompile>
+   <WarningLevel>Level3</WarningLevel><PrecompiledHeader>NotUsing</PrecompiledHeader>
+   <AdditionalIncludeDirectories>$(ProjectDir)include;$(ProjectDir)third_party\raylib-source\src;$(ProjectDir)third_party\raylib-source\src\external\glfw\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+   <PreprocessorDefinitions>PLATFORM_DESKTOP;GRAPHICS_API_OPENGL_33;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+   <CompileAs>CompileAsC</CompileAs>
+   <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+   <RuntimeLibrary Condition="'$(Configuration)'=='Release'">MultiThreaded</RuntimeLibrary>
+   <RuntimeLibrary Condition="'$(Configuration)'=='Debug'">MultiThreadedDebug</RuntimeLibrary>
+   <Optimization Condition="'$(Configuration)'=='Release'">MaxSpeed</Optimization>
+   <Optimization Condition="'$(Configuration)'=='Debug'">Disabled</Optimization>
+  </ClCompile>
+  
+ </ItemDefinitionGroup>
+ <ItemGroup><ClCompile Include="third_party\raylib-source\src\raudio.c" />
+<ClCompile Include="third_party\raylib-source\src\rcore.c" />
+<ClCompile Include="third_party\raylib-source\src\rmodels.c" />
+<ClCompile Include="third_party\raylib-source\src\rglfw.c" />
+<ClCompile Include="third_party\raylib-source\src\rshapes.c" />
+<ClCompile Include="third_party\raylib-source\src\rtext.c" />
+<ClCompile Include="third_party\raylib-source\src\rtextures.c" />
+<ClCompile Include="third_party\raylib-source\src\utils.c" /></ItemGroup>
+ 
+ <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

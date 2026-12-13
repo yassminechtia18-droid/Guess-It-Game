@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+ <ItemGroup Label="ProjectConfigurations">
+ <ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration>
+<ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+ </ItemGroup>
+ <PropertyGroup Label="Globals"><ProjectGuid>{89141C23-B77A-4F03-9440-DA5C6E0D6011}</ProjectGuid><Keyword>Win32Proj</Keyword><RootNamespace>HangwomenIntelligent</RootNamespace><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
+ <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+ <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>true</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>false</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+ <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+ <PropertyGroup><OutDir>$(ProjectDir)build-vs\$(Configuration)\</OutDir><IntDir>$(ProjectDir)build-vs\obj\HangwomenIntelligent\$(Configuration)\</IntDir><TargetName>HangwomenIntelligent</TargetName></PropertyGroup>
+ <ItemDefinitionGroup>
+  <ClCompile>
+   <WarningLevel>Level3</WarningLevel><PrecompiledHeader>NotUsing</PrecompiledHeader>
+   <AdditionalIncludeDirectories>$(ProjectDir)include;$(ProjectDir)third_party\raylib-source\src;$(ProjectDir)third_party\raylib-source\src\external\glfw\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+   <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+   <LanguageStandard>stdcpp17</LanguageStandard><ExceptionHandling>Sync</ExceptionHandling>
+   <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+   <RuntimeLibrary Condition="'$(Configuration)'=='Release'">MultiThreaded</RuntimeLibrary>
+   <RuntimeLibrary Condition="'$(Configuration)'=='Debug'">MultiThreadedDebug</RuntimeLibrary>
+   <Optimization Condition="'$(Configuration)'=='Release'">MaxSpeed</Optimization>
+   <Optimization Condition="'$(Configuration)'=='Debug'">Disabled</Optimization>
+  </ClCompile>
+  <Link><SubSystem>Console</SubSystem><AdditionalDependencies>opengl32.lib;gdi32.lib;winmm.lib;shell32.lib;user32.lib;%(AdditionalDependencies)</AdditionalDependencies></Link>
+ <PostBuildEvent><Command>xcopy /E /I /Y "$(ProjectDir)assets" "$(OutDir)assets\"</Command></PostBuildEvent>
+</ItemDefinitionGroup>
+ <ItemGroup><ClCompile Include="src\Interactif.cpp" />
+<ClCompile Include="src\Dessinable.cpp" />
+<ClCompile Include="src\Bouton.cpp" />
+<ClCompile Include="src\Dictionnaire.cpp" />
+<ClCompile Include="src\Ecran.cpp" />
+<ClCompile Include="src\EcranDifficulte.cpp" />
+<ClCompile Include="src\EcranMenu.cpp" />
+<ClCompile Include="src\EcranReussite.cpp" />
+<ClCompile Include="src\EcranCategories.cpp" />
+<ClCompile Include="src\EcranPartie.cpp" />
+<ClCompile Include="src\EcranRegles.cpp" />
+<ClCompile Include="src\EcranResultat.cpp" />
+<ClCompile Include="src\EcranScores.cpp" />
+<ClCompile Include="src\Jeu.cpp" />
+<ClCompile Include="src\Joueur.cpp" />
+<ClCompile Include="src\main.cpp" />
+<ClCompile Include="src\Mot.cpp" />
+<ClCompile Include="src\Niveau.cpp" />
+<ClCompile Include="src\Partie.cpp" />
+<ClCompile Include="src\Score.cpp" />
+<ClCompile Include="src\Style.cpp" /></ItemGroup>
+ <ItemGroup><ClInclude Include="include\Interactif.h" />
+<ClInclude Include="include\Dessinable.h" />
+<ClInclude Include="include\Bouton.h" />
+<ClInclude Include="include\Dictionnaire.h" />
+<ClInclude Include="include\Ecran.h" />
+<ClInclude Include="include\EcranDifficulte.h" />
+<ClInclude Include="include\EcranMenu.h" />
+<ClInclude Include="include\EcranReussite.h" />
+<ClInclude Include="include\EcranCategories.h" />
+<ClInclude Include="include\EcranPartie.h" />
+<ClInclude Include="include\EcranRegles.h" />
+<ClInclude Include="include\EcranResultat.h" />
+<ClInclude Include="include\EcranScores.h" />
+<ClInclude Include="include\Jeu.h" />
+<ClInclude Include="include\Joueur.h" />
+<ClInclude Include="include\Mot.h" />
+<ClInclude Include="include\Niveau.h" />
+<ClInclude Include="include\Partie.h" />
+<ClInclude Include="include\Score.h" />
+<ClInclude Include="include\Style.h" /></ItemGroup><ItemGroup><ProjectReference Include="raylib.vcxproj"><Project>{89141C23-B77A-4F03-9440-DA5C6E0D6012}</Project></ProjectReference></ItemGroup>
+ <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
