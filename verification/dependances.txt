@@ -1,0 +1,7 @@
+C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\extrait\HangwomenIntelligent_PRET_A_JOUER\HangwomenIntelligent.exe:     file format pei-x86-64
+	DLL Name: GDI32.dll
+	DLL Name: KERNEL32.dll
+	DLL Name: msvcrt.dll
+	DLL Name: SHELL32.dll
+	DLL Name: USER32.dll
+	DLL Name: WINMM.dll

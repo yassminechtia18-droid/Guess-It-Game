@@ -1,0 +1,86 @@
+[  2%] Building C object CMakeFiles/raylib.dir/third_party/raylib-source/src/raudio.c.obj
+[  7%] Building C object CMakeFiles/raylib.dir/third_party/raylib-source/src/rcore.c.obj
+[  7%] Building CXX object CMakeFiles/logique.dir/src/Dictionnaire.cpp.obj
+[ 12%] Building C object CMakeFiles/raylib.dir/third_party/raylib-source/src/rmodels.c.obj
+[ 12%] Building CXX object CMakeFiles/logique.dir/src/Joueur.cpp.obj
+[ 14%] Building CXX object CMakeFiles/logique.dir/src/Mot.cpp.obj
+[ 17%] Building C object CMakeFiles/raylib.dir/third_party/raylib-source/src/rglfw.c.obj
+[ 19%] Building CXX object CMakeFiles/logique.dir/src/Niveau.cpp.obj
+[ 21%] Building C object CMakeFiles/raylib.dir/third_party/raylib-source/src/rshapes.c.obj
+[ 24%] Building CXX object CMakeFiles/logique.dir/src/Partie.cpp.obj
+[ 26%] Building C object CMakeFiles/raylib.dir/third_party/raylib-source/src/rtext.c.obj
+[ 29%] Building C object CMakeFiles/raylib.dir/third_party/raylib-source/src/rtextures.c.obj
+[ 31%] Building CXX object CMakeFiles/logique.dir/src/Score.cpp.obj
+[ 34%] Building C object CMakeFiles/raylib.dir/third_party/raylib-source/src/utils.c.obj
+[ 36%] Linking CXX static library liblogique.a
+[ 36%] Built target logique
+[ 39%] Building CXX object CMakeFiles/test_logique.dir/tests/logique.cpp.obj
+[ 41%] Linking CXX executable test_logique.exe
+[ 41%] Built target test_logique
+In file included from C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\raudio.c:282:
+In function 'memcopy',
+    inlined from 'jar_mod_load' at C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h:1133:13:
+C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h:370:13: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  370 |         d[i]=s[i];
+      |         ~~~~^~~~~
+C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h: In function 'jar_mod_load':
+C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h:125:13: note: at offset 1080 into destination object 'title' of size 20
+  125 |     muchar  title[20];
+      |             ^~~~~
+In function 'memcopy',
+    inlined from 'jar_mod_load' at C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h:1133:13:
+C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h:370:13: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  370 |         d[i]=s[i];
+      |         ~~~~^~~~~
+C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h: In function 'jar_mod_load':
+C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h:125:13: note: at offset 1081 into destination object 'title' of size 20
+  125 |     muchar  title[20];
+      |             ^~~~~
+In function 'memcopy',
+    inlined from 'jar_mod_load' at C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h:1133:13:
+C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h:370:13: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  370 |         d[i]=s[i];
+      |         ~~~~^~~~~
+C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h: In function 'jar_mod_load':
+C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h:125:13: note: at offset 1082 into destination object 'title' of size 20
+  125 |     muchar  title[20];
+      |             ^~~~~
+In function 'memcopy',
+    inlined from 'jar_mod_load' at C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h:1133:13:
+C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h:370:13: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  370 |         d[i]=s[i];
+      |         ~~~~^~~~~
+C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h: In function 'jar_mod_load':
+C:\Users\User\Documents\Codex\2026-12-03\so-there\work\final\HangwomenIntelligent_CODE_SOURCE\third_party\raylib-source\src\external/jar_mod.h:125:13: note: at offset 1083 into destination object 'title' of size 20
+  125 |     muchar  title[20];
+      |             ^~~~~
+[ 43%] Linking C static library libraylib.a
+[ 43%] Built target raylib
+[ 46%] Building CXX object CMakeFiles/interface_jeu.dir/src/Bouton.cpp.obj
+[ 48%] Building CXX object CMakeFiles/interface_jeu.dir/src/Dessinable.cpp.obj
+[ 51%] Building CXX object CMakeFiles/interface_jeu.dir/src/Ecran.cpp.obj
+[ 53%] Building CXX object CMakeFiles/interface_jeu.dir/src/EcranCategories.cpp.obj
+[ 56%] Building CXX object CMakeFiles/interface_jeu.dir/src/EcranDifficulte.cpp.obj
+[ 60%] Building CXX object CMakeFiles/interface_jeu.dir/src/EcranMenu.cpp.obj
+[ 60%] Building CXX object CMakeFiles/interface_jeu.dir/src/EcranPartie.cpp.obj
+[ 63%] Building CXX object CMakeFiles/interface_jeu.dir/src/EcranRegles.cpp.obj
+[ 65%] Building CXX object CMakeFiles/interface_jeu.dir/src/EcranResultat.cpp.obj
+[ 68%] Building CXX object CMakeFiles/interface_jeu.dir/src/EcranReussite.cpp.obj
+[ 70%] Building CXX object CMakeFiles/interface_jeu.dir/src/EcranScores.cpp.obj
+[ 73%] Building CXX object CMakeFiles/interface_jeu.dir/src/Interactif.cpp.obj
+[ 75%] Building CXX object CMakeFiles/interface_jeu.dir/src/Jeu.cpp.obj
+[ 78%] Building CXX object CMakeFiles/interface_jeu.dir/src/Style.cpp.obj
+[ 80%] Linking CXX static library libinterface_jeu.a
+[ 80%] Built target interface_jeu
+[ 82%] Building CXX object CMakeFiles/HangwomenIntelligent.dir/src/main.cpp.obj
+[ 85%] Building CXX object CMakeFiles/test_interface.dir/tests/interface.cpp.obj
+[ 87%] Building CXX object CMakeFiles/test_polymorphisme.dir/tests/polymorphisme.cpp.obj
+[ 90%] Building CXX object CMakeFiles/test_progression.dir/tests/progression.cpp.obj
+[ 92%] Linking CXX executable HangwomenIntelligent.exe
+[ 95%] Linking CXX executable test_polymorphisme.exe
+[ 97%] Linking CXX executable test_progression.exe
+[100%] Linking CXX executable test_interface.exe
+[100%] Built target test_polymorphisme
+[100%] Built target HangwomenIntelligent
+[100%] Built target test_progression
+[100%] Built target test_interface
